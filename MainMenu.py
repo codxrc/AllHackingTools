@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 #Copyright 2021 AllHackingTools
-#Written by : Misha Korzhik
-#Github     : http://github.com/mishakorzik                                                                           
+#Written by : Rc
+#Github     github/codexrc                                                             
 import os
 import time
 import sys
